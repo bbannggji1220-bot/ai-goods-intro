@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>내 손안의 AI 굿즈 · 연수 소개 영상</title>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#0A0A0A;color:#F5F5F5;font:16px/1.5 system-ui,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+main{min-height:100vh;display:grid;place-items:center;padding:clamp(12px,3vw,40px)}
+.wrap{width:min(100%,1280px)}
+video{width:100%;aspect-ratio:16/9;display:block;background:#0A0A0A;border-radius:12px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:14px}
+.row b{font-size:18px}.row span{color:#B8FF00;font-size:14px}
+button{font:inherit;font-weight:700;border:0;border-radius:999px;padding:10px 18px;background:#FF2BD6;color:#0A0A0A;cursor:pointer;min-height:44px}
+button:focus-visible{outline:3px solid #B8FF00;outline-offset:3px}
+</style></head><body>
+<main><div class="wrap">
+  <video id="v" src="bumper.mp4" autoplay muted loop playsinline controls preload="auto"></video>
+  <div class="row"><div><b>내 손안의 AI 굿즈</b><br><span>AI·디지털 결과물로 만드는 NFC 키링 · 교원 연수</span></div>
+  <button id="fs" type="button">크게 보기</button></div>
+</div></main>
+<script>
+{const v=document.getElementById('v');
+ document.getElementById('fs').addEventListener('click',()=>{try{(v.requestFullscreen||v.webkitEnterFullscreen||function(){}).call(v)}catch(e){}});
+ v.play().catch(()=>{});}
+</script>
+</body></html>
